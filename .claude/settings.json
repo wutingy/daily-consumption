@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"from pdf2image import convert_from_path; print\\('ok'\\)\")",
+      "Bash(python3 src/pdf_to_images.py eStatement_202603.pdf)",
+      "Bash(python3 /Users/wutingy/Projects/daily-consumption/src/pdf_to_images.py /Users/wutingy/Projects/daily-consumption/eStatement_202603.pdf)",
+      "Bash(python3 /Users/wutingy/Projects/daily-consumption/src/pdf_to_images.py /Users/wutingy/Projects/daily-consumption/assets/eStatement_202603.pdf)",
+      "Bash(python3 /Users/wutingy/Projects/daily-consumption/src/pdf_to_images.py /Users/wutingy/Projects/daily-consumption/assets/eStatement_202603.pdf --password F227597537)",
+      "Bash(python3 run.py)",
+      "Bash(/usr/bin/python3 run.py)",
+      "Read(//Users/wutingy/Downloads/**)",
+      "Read(//Users/wutingy/Desktop/**)",
+      "Read(//Users/wutingy/**)",
+      "Bash(/usr/bin/python3 src/pdf_to_images.py assets/信用卡電子帳單消費明細_11502.pdf --password F227597537 --pages 5)",
+      "Bash(/usr/bin/python3 src/pdf_to_images.py assets/信用卡電子帳單消費明細_11503.pdf --password F227597537 --pages 5)",
+      "Bash(mkdir -p hsbc cathay)",
+      "Bash(mv eStatement_*.pdf eStatement_202603 hsbc/)",
+      "Bash(mv 信用卡電子帳單消費明細_11502.pdf 信用卡電子帳單消費明細_11502 信用卡電子帳單消費明細_11503.pdf 信用卡電子帳單消費明細_11503 cathay/)",
+      "Bash(python3 -c ':*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /Users/wutingy/Projects/daily-consumption && /usr/bin/python3 run.py 2>/dev/null || true",
+            "statusMessage": "更新報表..."
+          }
+        ]
+      }
+    ]
+  }
+}

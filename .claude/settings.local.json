@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import pdfplumber; pdf = pdfplumber.open\\('/Users/wutingy/Projects/daily-consumption/assets/eStatement_202602.pdf'\\); print\\(pdf.pages[0].extract_text\\(\\)[:3000]\\)\")",
+      "Bash(python3 -c \"import PyPDF2; reader = PyPDF2.PdfReader\\('/Users/wutingy/Projects/daily-consumption/assets/eStatement_202602.pdf'\\); print\\(reader.pages[0].extract_text\\(\\)[:3000]\\)\")",
+      "Bash(python3 -c \"import pypdf; reader = pypdf.PdfReader\\('/Users/wutingy/Projects/daily-consumption/assets/eStatement_202602.pdf'\\); print\\(reader.pages[0].extract_text\\(\\)[:3000]\\)\")",
+      "Bash(python3 -c ':*)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(pip3 install:*)",
+      "Bash(tesseract --version)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(tesseract --list-langs)",
+      "Bash(/opt/homebrew/bin/tesseract --version)",
+      "Bash(/opt/homebrew/bin/tesseract --list-langs)"
+    ]
+  }
+}

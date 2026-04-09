@@ -1,0 +1,1849 @@
+[
+  {
+    "year_month": "2025-11",
+    "summary": {
+      "due_date": "2025/12/12",
+      "billing_date": "2025/11/24",
+      "previous_balance": 19115,
+      "credit_limit": 180000,
+      "interest_rate": "09.680%",
+      "min_payment": 2926,
+      "cashback_balance": 342,
+      "new_charges": 2926,
+      "current_balance": 29120,
+      "year_month": "2025-11",
+      "filename": "eStatement_202511.pdf"
+    },
+    "transactions": [
+      {
+        "tx_date": "2025/10/26",
+        "posting_date": "2025/10/27",
+        "amount": -203,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "回饋金自動折抵",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/12",
+        "posting_date": "2025/11/12",
+        "amount": -18912,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "自動扣繳 2025/10月",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/03",
+        "posting_date": "2025/11/05",
+        "amount": 8,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/21",
+        "posting_date": "2025/11/22",
+        "amount": 7,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (YouTube)",
+        "category": "手續費",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/10/24",
+        "posting_date": "2025/10/28",
+        "amount": 5509,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "特力屋 - 台東店",
+        "category": "其他",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/10/27",
+        "posting_date": "2025/10/27",
+        "amount": 499,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/10/28",
+        "posting_date": "2025/11/03",
+        "amount": 1120,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/10/30",
+        "posting_date": "2025/11/07",
+        "amount": 587,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "綜所稅補徵 / 房屋稅 / 地價稅",
+        "category": "稅費",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/03",
+        "posting_date": "2025/11/07",
+        "amount": 1212,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "PayNow - 玉祥興業",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/08",
+        "posting_date": "2025/11/11",
+        "amount": 180,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "APE中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/09",
+        "posting_date": "2025/11/14",
+        "amount": 2076,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "富邦產物保險",
+        "category": "保險",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/10",
+        "posting_date": "2025/11/14",
+        "amount": 59,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "酷澎WOW",
+        "category": "訂閱服務",
+        "alert": true
+      },
+      {
+        "tx_date": "2025/11/11",
+        "posting_date": "2025/11/19",
+        "amount": 760,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/11",
+        "posting_date": "2025/11/14",
+        "amount": 2165,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台灣主婦聯盟",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/12",
+        "posting_date": "2025/11/19",
+        "amount": 212,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/12",
+        "posting_date": "2025/11/18",
+        "amount": 998,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/13",
+        "posting_date": "2025/11/13",
+        "amount": 721,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "水費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/16",
+        "posting_date": "2025/11/20",
+        "amount": 2432,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/17",
+        "posting_date": "2025/11/21",
+        "amount": 202,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/17",
+        "posting_date": "2025/11/21",
+        "amount": 336,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/18",
+        "posting_date": "2025/11/21",
+        "amount": 363,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "里仁台東更生店",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/19",
+        "posting_date": "2025/11/20",
+        "amount": 150,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台東馬偕紀念醫院",
+        "category": "醫療",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/10/31",
+        "posting_date": "2025/11/05",
+        "amount": 2760,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/11/03",
+        "posting_date": "2025/11/05",
+        "amount": 558,
+        "foreign_currency": "SGP",
+        "foreign_amount": 558.0,
+        "merchant": "SHOPEE PAY",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/11/04",
+        "posting_date": "2025/11/07",
+        "amount": 105,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/11/05",
+        "posting_date": "2025/11/11",
+        "amount": 295,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/11/21",
+        "posting_date": "2025/11/22",
+        "amount": 479,
+        "foreign_currency": "USA",
+        "foreign_amount": 479.0,
+        "merchant": "YouTube Premium",
+        "category": "訂閱服務",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/10/22",
+        "posting_date": "2025/10/28",
+        "amount": 500,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "藍天二輪生活館",
+        "category": "其他",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/10/22",
+        "posting_date": "2025/10/28",
+        "amount": 2490,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "特力屋 - 台東店",
+        "category": "其他",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/10/26",
+        "posting_date": "2025/10/29",
+        "amount": 104,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/10/26",
+        "posting_date": "2025/10/29",
+        "amount": 1098,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/11/07",
+        "posting_date": "2025/11/12",
+        "amount": 1135,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油 - 卑南自助加油站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      }
+    ]
+  },
+  {
+    "year_month": "2025-12",
+    "summary": {
+      "due_date": "2026/01/11",
+      "billing_date": "2025/12/24",
+      "previous_balance": 29120,
+      "credit_limit": 180000,
+      "interest_rate": "09.680%",
+      "min_payment": 3101,
+      "cashback_balance": 353,
+      "new_charges": 3101,
+      "current_balance": 31244,
+      "year_month": "2025-12",
+      "filename": "eStatement_202512.pdf"
+    },
+    "transactions": [
+      {
+        "tx_date": "2025/11/20",
+        "posting_date": "2025/11/25",
+        "amount": -336,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/24",
+        "posting_date": "2025/11/25",
+        "amount": -342,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "回饋金自動折抵",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/27",
+        "posting_date": "2025/12/02",
+        "amount": -375,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/15",
+        "posting_date": "2025/12/15",
+        "amount": -28067,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "自動扣繳 2025/11月",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/21",
+        "posting_date": "2025/12/22",
+        "amount": 7,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (YouTube)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/08",
+        "posting_date": "2025/12/10",
+        "amount": 6,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (SHOPEE)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/19",
+        "posting_date": "2025/11/25",
+        "amount": 2059,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/22",
+        "posting_date": "2025/11/26",
+        "amount": 375,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/25",
+        "posting_date": "2025/11/25",
+        "amount": 573,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/26",
+        "posting_date": "2025/12/02",
+        "amount": 470,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/27",
+        "posting_date": "2025/12/03",
+        "amount": 375,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/11/28",
+        "posting_date": "2025/12/03",
+        "amount": 450,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/02",
+        "posting_date": "2025/12/05",
+        "amount": 695,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/02",
+        "posting_date": "2025/12/08",
+        "amount": 892,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/03",
+        "posting_date": "2025/12/09",
+        "amount": 159,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/08",
+        "posting_date": "2025/12/10",
+        "amount": 396,
+        "foreign_currency": "SGP",
+        "foreign_amount": 396.0,
+        "merchant": "SHOPEE PAY",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/08",
+        "posting_date": "2025/12/12",
+        "amount": 243,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/08",
+        "posting_date": "2025/12/12",
+        "amount": 270,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/08",
+        "posting_date": "2025/12/12",
+        "amount": 345,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/10",
+        "posting_date": "2025/12/16",
+        "amount": 59,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "酷澎WOW",
+        "category": "訂閱服務",
+        "alert": true
+      },
+      {
+        "tx_date": "2025/12/10",
+        "posting_date": "2025/12/16",
+        "amount": 900,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "PayNow",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/11",
+        "posting_date": "2025/12/17",
+        "amount": 337,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/11",
+        "posting_date": "2025/12/16",
+        "amount": 952,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/15",
+        "posting_date": "2025/12/18",
+        "amount": 164,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "桂田喜來登",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/15",
+        "posting_date": "2025/12/18",
+        "amount": 1425,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/18",
+        "posting_date": "2025/12/23",
+        "amount": 212,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/23",
+        "posting_date": "2025/12/23",
+        "amount": 190,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台電電費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/23",
+        "posting_date": "2025/12/23",
+        "amount": 484,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台電電費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/23",
+        "posting_date": "2025/12/23",
+        "amount": 989,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台電電費",
+        "category": "水電",
+        "card": "正卡"
+      },
+      {
+        "tx_date": "2025/11/24",
+        "posting_date": "2025/11/27",
+        "amount": 102,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/12/16",
+        "posting_date": "2025/12/19",
+        "amount": 114,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/12/21",
+        "posting_date": "2025/12/22",
+        "amount": 479,
+        "foreign_currency": "USA",
+        "foreign_amount": 479.0,
+        "merchant": "YouTube Premium",
+        "category": "訂閱服務",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/11/20",
+        "posting_date": "2025/11/25",
+        "amount": 686,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/11/27",
+        "posting_date": "2025/12/02",
+        "amount": 695,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/12/01",
+        "posting_date": "2025/12/12",
+        "amount": 14800,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "冠成汽車行",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/12/02",
+        "posting_date": "2025/12/05",
+        "amount": 1224,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2025/12/07",
+        "posting_date": "2025/12/10",
+        "amount": 117,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      }
+    ]
+  },
+  {
+    "year_month": "2026-01",
+    "summary": {
+      "due_date": "2026/02/11",
+      "billing_date": "2026/01/24",
+      "previous_balance": 31244,
+      "credit_limit": 180000,
+      "interest_rate": "09.680%",
+      "min_payment": 3065,
+      "cashback_balance": 363,
+      "new_charges": 3065,
+      "current_balance": 30954,
+      "year_month": "2026-01",
+      "filename": "eStatement_202601.pdf"
+    },
+    "transactions": [
+      {
+        "tx_date": "2026/01/12",
+        "posting_date": "2026/01/15",
+        "amount": -1872,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵 退款",
+        "category": "退款",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/24",
+        "posting_date": "2025/12/30",
+        "amount": -675,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵 退款",
+        "category": "退款",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/24",
+        "posting_date": "2025/12/25",
+        "amount": -353,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "回饋金自動折抵",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/13",
+        "amount": -30216,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "自動扣繳 2025/12月",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/01",
+        "posting_date": "2026/01/02",
+        "amount": 1,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/08",
+        "posting_date": "2026/01/09",
+        "amount": 42,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/21",
+        "posting_date": "2026/01/22",
+        "amount": 7,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (SHOPEE)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/07",
+        "posting_date": "2026/01/09",
+        "amount": 5,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (SHOPEE)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/10",
+        "posting_date": "2026/01/13",
+        "amount": 4,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (SHOPEE)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/15",
+        "amount": 4,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (SHOPEE)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/15",
+        "amount": 6,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (YouTube)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/23",
+        "posting_date": "2025/12/29",
+        "amount": 472,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/24",
+        "posting_date": "2025/12/30",
+        "amount": 1906,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/26",
+        "posting_date": "2025/12/26",
+        "amount": 680,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/28",
+        "posting_date": "2025/01/02",
+        "amount": 7142,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/29",
+        "posting_date": "2025/01/05",
+        "amount": 538,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/02",
+        "posting_date": "2026/01/06",
+        "amount": 274,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/02",
+        "posting_date": "2026/01/06",
+        "amount": 646,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/03",
+        "posting_date": "2026/01/07",
+        "amount": 210,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/03",
+        "posting_date": "2026/01/07",
+        "amount": 248,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/03",
+        "posting_date": "2026/01/07",
+        "amount": 279,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/03",
+        "posting_date": "2026/01/07",
+        "amount": 546,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/03",
+        "posting_date": "2026/01/07",
+        "amount": 584,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/03",
+        "posting_date": "2026/01/07",
+        "amount": 2398,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "momo購物",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/05",
+        "posting_date": "2026/01/09",
+        "amount": 180,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "APE中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/07",
+        "posting_date": "2026/01/09",
+        "amount": 355,
+        "foreign_currency": "SGP",
+        "foreign_amount": 355.0,
+        "merchant": "SHOPEE PAY",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/08",
+        "posting_date": "2026/01/14",
+        "amount": 1230,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/08",
+        "posting_date": "2026/01/14",
+        "amount": 1375,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/10",
+        "posting_date": "2026/01/13",
+        "amount": 253,
+        "foreign_currency": "SGP",
+        "foreign_amount": 253.0,
+        "merchant": "SHOPEE PAY",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/10",
+        "posting_date": "2026/01/14",
+        "amount": 59,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "酷澎WOW",
+        "category": "訂閱服務",
+        "alert": true
+      },
+      {
+        "tx_date": "2026/01/12",
+        "posting_date": "2026/01/16",
+        "amount": 315,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/12",
+        "posting_date": "2026/01/16",
+        "amount": 1100,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/15",
+        "amount": 253,
+        "foreign_currency": "SGP",
+        "foreign_amount": 253.0,
+        "merchant": "SHOPEE PAY",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/15",
+        "amount": 376,
+        "foreign_currency": "SGP",
+        "foreign_amount": 376.0,
+        "merchant": "SHOPEE PAY",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/13",
+        "amount": 701,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "水費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/14",
+        "posting_date": "2026/01/20",
+        "amount": 250,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/14",
+        "posting_date": "2026/01/19",
+        "amount": 513,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "里仁台東更生店",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/15",
+        "posting_date": "2026/01/20",
+        "amount": 484,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/15",
+        "posting_date": "2026/01/20",
+        "amount": 1050,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/17",
+        "posting_date": "2026/01/21",
+        "amount": 369,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "杏一醫療",
+        "category": "醫療",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/18",
+        "posting_date": "2026/01/22",
+        "amount": 90,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "高雄美術館",
+        "category": "旅遊",
+        "alert": false
+      },
+      {
+        "tx_date": "2025/12/26",
+        "posting_date": "2025/12/30",
+        "amount": 872,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/01",
+        "posting_date": "2026/01/02",
+        "amount": 62,
+        "foreign_currency": "USA",
+        "foreign_amount": 61.89,
+        "merchant": "NewMindStart",
+        "category": "訂閱服務",
+        "alert": true,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/11",
+        "posting_date": "2026/01/12",
+        "amount": -2812,
+        "foreign_currency": "USA",
+        "foreign_amount": -89.0,
+        "merchant": "NewMindStart 退款",
+        "category": "退款",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/16",
+        "amount": -253,
+        "foreign_currency": "SGP",
+        "foreign_amount": -253.0,
+        "merchant": "SHOPEE PAY 退款",
+        "category": "退款",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/13",
+        "posting_date": "2026/01/16",
+        "amount": -355,
+        "foreign_currency": "SGP",
+        "foreign_amount": -355.0,
+        "merchant": "SHOPEE PAY 退款",
+        "category": "退款",
+        "alert": false
+      }
+    ]
+  },
+  {
+    "year_month": "2026-02",
+    "summary": {
+      "due_date": "2026/03/14",
+      "billing_date": "2026/02/24",
+      "previous_balance": 30954,
+      "credit_limit": 180000,
+      "interest_rate": "09.680%",
+      "min_payment": 2838,
+      "cashback_balance": 320,
+      "new_charges": 2838,
+      "current_balance": 28320,
+      "year_month": "2026-02",
+      "filename": "eStatement_202602.pdf"
+    },
+    "transactions": [
+      {
+        "tx_date": "2026/01/24",
+        "posting_date": "2026/01/25",
+        "amount": -363,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "回饋金自動折抵",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/12",
+        "posting_date": "2026/02/12",
+        "amount": -30591,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "自動扣繳 2026/01月",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/21",
+        "posting_date": "2026/02/22",
+        "amount": 7,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (YouTube)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/21",
+        "posting_date": "2026/01/27",
+        "amount": 2359,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/22",
+        "posting_date": "2026/01/27",
+        "amount": 239,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/26",
+        "posting_date": "2026/01/26",
+        "amount": 599,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/28",
+        "posting_date": "2026/02/03",
+        "amount": 200,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/29",
+        "posting_date": "2026/02/03",
+        "amount": 350,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "桂田喜來登",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/29",
+        "posting_date": "2026/02/03",
+        "amount": 590,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/10",
+        "posting_date": "2026/02/23",
+        "amount": 59,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "酷澎WOW",
+        "category": "訂閱服務",
+        "alert": true
+      },
+      {
+        "tx_date": "2026/02/18",
+        "posting_date": "2026/02/24",
+        "amount": 180,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "APE中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/18",
+        "posting_date": "2026/02/24",
+        "amount": 3806,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "印度香料王餐廳",
+        "category": "外食",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/23",
+        "posting_date": "2026/02/23",
+        "amount": 389,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台電電費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/23",
+        "posting_date": "2026/02/23",
+        "amount": 632,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台電電費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/23",
+        "posting_date": "2026/02/23",
+        "amount": 911,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "台電電費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/01/21",
+        "posting_date": "2026/01/26",
+        "amount": 365,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "DECATHLON 迪卡儂",
+        "category": "運動用品",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/23",
+        "posting_date": "2026/01/28",
+        "amount": 3476,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "固得租賃",
+        "category": "旅遊",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/02/21",
+        "posting_date": "2026/02/22",
+        "amount": 479,
+        "foreign_currency": "USA",
+        "foreign_amount": 479.0,
+        "merchant": "YouTube Premium",
+        "category": "訂閱服務",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/15",
+        "posting_date": "2026/01/26",
+        "amount": 500,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "冠成汽車行",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/15",
+        "posting_date": "2026/01/26",
+        "amount": 5350,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "冠成汽車行",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/23",
+        "posting_date": "2026/01/28",
+        "amount": 1202,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/23",
+        "posting_date": "2026/01/29",
+        "amount": 2600,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "冠成汽車行",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/02/01",
+        "posting_date": "2026/02/04",
+        "amount": 924,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/02/01",
+        "posting_date": "2026/02/04",
+        "amount": 1874,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/02/13",
+        "posting_date": "2026/02/24",
+        "amount": 1229,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油 - 卑南自助加油站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      }
+    ]
+  },
+  {
+    "year_month": "2026-03",
+    "summary": {
+      "due_date": "2026/04/11",
+      "billing_date": "2026/03/24",
+      "previous_balance": 28320,
+      "credit_limit": 180000,
+      "interest_rate": "09.680%",
+      "min_payment": 2200,
+      "cashback_balance": 260,
+      "new_charges": 2200,
+      "current_balance": 22033,
+      "year_month": "2026-03",
+      "filename": "eStatement_202603.pdf"
+    },
+    "transactions": [
+      {
+        "tx_date": "2026/03/09",
+        "posting_date": "2026/03/16",
+        "amount": -16986,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "kkday",
+        "category": "旅遊",
+        "alert": false,
+        "exclude_from_stats": true
+      },
+      {
+        "tx_date": "2026/02/24",
+        "posting_date": "2026/02/25",
+        "amount": -320,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "回饋金自動折抵",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/26",
+        "posting_date": "2026/03/04",
+        "amount": -59,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "酷澎WOW",
+        "category": "訂閱服務",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/04",
+        "posting_date": "2026/03/11",
+        "amount": -78,
+        "foreign_currency": "KOR",
+        "foreign_amount": -78.0,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/17",
+        "posting_date": "2026/03/17",
+        "amount": -27941,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "自動扣繳 2026/02月",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/04",
+        "posting_date": "2026/03/06",
+        "amount": 12,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費 (COUPANG)",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/04",
+        "posting_date": "2026/03/06",
+        "amount": 824,
+        "foreign_currency": "KOR",
+        "foreign_amount": 824.0,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/04",
+        "posting_date": "2026/03/10",
+        "amount": 770,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/04",
+        "posting_date": "2026/03/10",
+        "amount": 974,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "COUPANG 酷澎",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/05",
+        "posting_date": "2026/03/05",
+        "amount": 599,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中華電信",
+        "category": "電信",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/06",
+        "posting_date": "2026/03/10",
+        "amount": 2792,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "DECATHLON 迪卡儂",
+        "category": "運動用品",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/07",
+        "posting_date": "2026/03/10",
+        "amount": 80,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "麥當勞",
+        "category": "外食",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/09",
+        "posting_date": "2026/03/13",
+        "amount": 735,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/09",
+        "posting_date": "2026/03/13",
+        "amount": 754,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "順立智慧(彰農米糧)",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/09",
+        "posting_date": "2026/03/13",
+        "amount": 774,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/09",
+        "posting_date": "2026/03/13",
+        "amount": 990,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "momo購物",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/10",
+        "posting_date": "2026/03/16",
+        "amount": 392,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/11",
+        "posting_date": "2026/03/17",
+        "amount": 569,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/11",
+        "posting_date": "2026/03/17",
+        "amount": 1053,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/12",
+        "posting_date": "2026/03/17",
+        "amount": 1243,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/12",
+        "posting_date": "2026/03/17",
+        "amount": 2368,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/13",
+        "posting_date": "2026/03/18",
+        "amount": 952,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵 台東站",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/13",
+        "posting_date": "2026/03/13",
+        "amount": 663,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "水費",
+        "category": "水電",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/14",
+        "posting_date": "2026/03/18",
+        "amount": 129,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油 - 馬蘭站",
+        "category": "交通",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/15",
+        "posting_date": "2026/03/18",
+        "amount": 1298,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "DECATHLON 迪卡儂",
+        "category": "運動用品",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/17",
+        "posting_date": "2026/03/23",
+        "amount": 530,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/17",
+        "posting_date": "2026/03/23",
+        "amount": 649,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/20",
+        "posting_date": "2026/03/24",
+        "amount": 368,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "EcLife良興購物網",
+        "category": "網購",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/02",
+        "posting_date": "2026/03/05",
+        "amount": 105,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/03/09",
+        "posting_date": "2026/03/12",
+        "amount": 16986,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "kkday",
+        "category": "旅遊",
+        "alert": false,
+        "card": "副卡1",
+        "exclude_from_stats": true
+      },
+      {
+        "tx_date": "2026/03/07",
+        "posting_date": "2026/03/11",
+        "amount": 1155,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/03/18",
+        "posting_date": "2026/03/23",
+        "amount": 1333,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡2"
+      }
+    ]
+  }
+]
