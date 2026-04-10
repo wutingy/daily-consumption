@@ -16,7 +16,13 @@
       "Bash(mkdir -p hsbc cathay)",
       "Bash(mv eStatement_*.pdf eStatement_202603 hsbc/)",
       "Bash(mv 信用卡電子帳單消費明細_11502.pdf 信用卡電子帳單消費明細_11502 信用卡電子帳單消費明細_11503.pdf 信用卡電子帳單消費明細_11503 cathay/)",
-      "Bash(python3 -c ':*)"
+      "Bash(python3 -c ':*)",
+      "Bash(python3 -)",
+      "Bash(/usr/bin/python3 src/pdf_to_images.py assets/hsbc/eStatement_202512.pdf assets/hsbc/eStatement_202601.pdf assets/hsbc/eStatement_202603.pdf --pages 2)",
+      "Bash(/usr/bin/python3 src/pdf_to_images.py assets/hsbc/eStatement_202512.pdf assets/hsbc/eStatement_202601.pdf assets/hsbc/eStatement_202603.pdf --pages 2 --password F227597537)",
+      "Bash(/usr/bin/python3 src/pdf_to_images.py assets/hsbc/eStatement_202601.pdf --password F227597537 --pages 10)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)"
     ]
   },
   "hooks": {

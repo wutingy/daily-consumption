@@ -80,6 +80,23 @@ _HTML_TEMPLATE = '''<!DOCTYPE html>
     gap: 12px;
     margin-bottom: 24px;
   }
+  .cards-multi {
+    display: grid;
+    grid-template-columns: 88px repeat(4, 1fr);
+    gap: 10px 12px;
+    margin-bottom: 24px;
+    align-items: stretch;
+  }
+  .cards-multi .bank-row-label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding-right: 6px;
+    text-align: right;
+    line-height: 1.3;
+  }
   .card {
     background: var(--card-bg);
     border-radius: 8px;
@@ -154,6 +171,19 @@ _HTML_TEMPLATE = '''<!DOCTYPE html>
   tr.alert-row td { background: #fffbeb !important; }
   tr.alert-row td:first-child { border-left: 3px solid #f59e0b; }
 
+  /* ── Bank sections ── */
+  .bank-section { margin-bottom: 28px; }
+  .bank-section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    border-radius: 8px 8px 0 0;
+    color: #fff;
+  }
+  .bank-section-header .bank-label { font-size: 0.9rem; font-weight: 700; }
+  .bank-section-header .bank-total { margin-left: auto; font-size: 0.9rem; font-weight: 600; opacity: 0.9; }
+
   /* ── Card sections ── */
   .card-section { margin-bottom: 20px; }
   .card-section-header {
@@ -219,8 +249,7 @@ _HTML_TEMPLATE = '''<!DOCTYPE html>
 <body>
 
 <header>
-  <div class="hsbc-logo">HSBC</div>
-  <h1>現金回饋御璽卡 消費分析</h1>
+  <h1>家用信用卡分析</h1>
 </header>
 
 <div class="tabs" id="tabs"></div>
@@ -256,7 +285,18 @@ _HTML_TEMPLATE = '''<!DOCTYPE html>
 <script>
 const DATA = __DATA__;
 
-let currentIdx = DATA.length - 1;
+// Group entries by year_month (multiple banks can share same month)
+const MONTHS = [...new Set(DATA.map(d => d.year_month))].sort();
+const MONTH_DATA = MONTHS.map(m => DATA.filter(d => d.year_month === m));
+
+const BANK_NAMES  = { hsbc: 'HSBC 御璽卡', cathay: '國泰世華' };
+const BANK_COLORS = { hsbc: '#db0011',     cathay: '#006b3c'  };
+
+function allTx(entries) {
+  return entries.flatMap(e => e.transactions);
+}
+
+let currentIdx = MONTH_DATA.length - 1;
 let trendChart = null;
 let pieChart = null;
 let dailyChart = null;
@@ -290,30 +330,34 @@ function fmt(n) {
 
 function renderTabs() {
   const tabs = document.getElementById('tabs');
-  tabs.innerHTML = DATA.map((d, i) => `
+  tabs.innerHTML = MONTHS.map((m, i) => `
     <button class="tab-btn ${i === currentIdx ? 'active' : ''}"
-            onclick="switchMonth(${i})">${d.year_month}</button>
+            onclick="switchMonth(${i})">${m}</button>
   `).join('');
 }
 
-function renderAlerts(d) {
-  const alerts = d.transactions.filter(t => t.alert);
+function renderAlerts(entries) {
+  const alerts = allTx(entries).filter(t => t.alert);
 
-  // Check auto-debit vs previous balance
-  const prevBal = d.summary.previous_balance || 0;
-  const autoDebit = d.transactions.find(t => t.merchant && t.merchant.startsWith('自動扣繳'));
-  const overPay = autoDebit && Math.abs(autoDebit.amount) > prevBal;
+  // HSBC-specific checks
+  const hsbc = entries.find(e => (e.bank || 'hsbc') === 'hsbc');
+  let overPay = false, paymentMismatch = false, cashbackMismatch = false;
+  let autoDebit, prevBal, cashbackTotal, prevCashback, paymentCount;
+  if (hsbc) {
+    prevBal = hsbc.summary.previous_balance || 0;
+    autoDebit = hsbc.transactions.find(t => t.merchant && t.merchant.startsWith('自動扣繳'));
+    overPay = autoDebit && Math.abs(autoDebit.amount) > prevBal;
 
-  // Check 繳款/折抵 count == 2
-  const paymentCount = d.transactions.filter(t => t.category === '繳款/折抵').length;
-  const paymentMismatch = paymentCount !== 2;
+    paymentCount = hsbc.transactions.filter(t => t.category === '繳款/折抵').length;
+    paymentMismatch = paymentCount !== 2;
 
-  // Check cashback折抵 vs previous month cashback_balance
-  const idx = DATA.indexOf(d);
-  const prevCashback = idx > 0 ? (DATA[idx-1].summary.cashback_balance || 0) : null;
-  const cashbackTxs = d.transactions.filter(t => t.merchant === '回饋金自動折抵');
-  const cashbackTotal = cashbackTxs.reduce((s, t) => s + Math.abs(t.amount), 0);
-  const cashbackMismatch = prevCashback !== null && cashbackTotal > 0 && cashbackTotal !== prevCashback;
+    const monthIdx = MONTHS.indexOf(hsbc.year_month);
+    const prevHsbc = monthIdx > 0 ? MONTH_DATA[monthIdx - 1].find(e => (e.bank || 'hsbc') === 'hsbc') : null;
+    prevCashback = prevHsbc ? (prevHsbc.summary.cashback_balance || 0) : null;
+    const cashbackTxs = hsbc.transactions.filter(t => t.merchant === '回饋金自動折抵');
+    cashbackTotal = cashbackTxs.reduce((s, t) => s + Math.abs(t.amount), 0);
+    cashbackMismatch = prevCashback !== null && cashbackTotal > 0 && cashbackTotal !== prevCashback;
+  }
 
   const banner = document.getElementById('alertBanner');
   const list = document.getElementById('alertList');
@@ -346,34 +390,51 @@ function renderAlerts(d) {
   list.innerHTML = html;
 }
 
-function renderCards(d) {
-  const s = d.summary;
-  const charges = s.current_balance || 0;
-  const txCount = d.transactions.filter(t => t.amount > 0 && !t.exclude_from_stats).length;
+function renderCards(entries) {
+  const el = document.getElementById('cards');
 
-  document.getElementById('cards').innerHTML = `
-    <div class="card">
-      <div class="card-label">本期應繳總額</div>
-      <div class="card-value red">$${fmt(charges)}</div>
-    </div>
-    <div class="card">
-      <div class="card-label">繳款截止日</div>
-      <div class="card-value" style="font-size:1.1rem">${s.due_date || '—'}</div>
-    </div>
-    <div class="card">
-      <div class="card-label">消費筆數</div>
-      <div class="card-value">${txCount}</div>
-    </div>
-    <div class="card">
-      <div class="card-label">本期回饋金</div>
-      <div class="card-value green">$${fmt(s.cashback_balance || 0)}</div>
-    </div>
-  `;
+  if (entries.length === 1) {
+    el.className = 'cards';
+    const e = entries[0];
+    const s = e.summary;
+    const txCount = e.transactions.filter(t => t.amount > 0 && !t.exclude_from_stats).length;
+    el.innerHTML = `
+      <div class="card"><div class="card-label">本期應繳總額</div><div class="card-value red">$${fmt(s.current_balance || 0)}</div></div>
+      <div class="card"><div class="card-label">繳款截止日</div><div class="card-value" style="font-size:1.1rem">${s.due_date || '—'}</div></div>
+      <div class="card"><div class="card-label">消費筆數</div><div class="card-value">${txCount}</div></div>
+      <div class="card"><div class="card-label">本期回饋金</div><div class="card-value green">$${fmt(s.cashback_balance || 0)}</div></div>
+    `;
+    return;
+  }
+
+  // Multi-bank: 5-col grid (label + 4 cards), rows aligned
+  el.className = 'cards-multi';
+  let html = '';
+  for (const e of entries) {
+    const bank = e.bank || 'hsbc';
+    const name = BANK_NAMES[bank] || bank;
+    const color = BANK_COLORS[bank] || '#1a1a2e';
+    const s = e.summary;
+    const txCount = e.transactions.filter(t => t.amount > 0 && !t.exclude_from_stats).length;
+    html += `<div class="bank-row-label" style="color:${color}">${name}</div>`;
+    html += `<div class="card"><div class="card-label">本期應繳</div><div class="card-value red">$${fmt(s.current_balance || 0)}</div></div>`;
+    html += `<div class="card"><div class="card-label">截止日</div><div class="card-value" style="font-size:1.1rem">${s.due_date || '—'}</div></div>`;
+    html += `<div class="card"><div class="card-label">消費筆數</div><div class="card-value">${txCount}</div></div>`;
+    if (bank === 'hsbc') {
+      html += `<div class="card"><div class="card-label">本期回饋金</div><div class="card-value green">$${fmt(s.cashback_balance || 0)}</div></div>`;
+    } else if (bank === 'cathay') {
+      const pxTotal = e.transactions.filter(t => /全聯/.test(t.merchant) && t.amount > 0).reduce((s, t) => s + t.amount, 0);
+      html += `<div class="card"><div class="card-label">全聯門市</div><div class="card-value">$${fmt(pxTotal)}</div></div>`;
+    } else {
+      html += `<div></div>`;
+    }
+  }
+  el.innerHTML = html;
 }
 
-function renderPie(d) {
+function renderPie(entries) {
   const bycat = {};
-  d.transactions
+  allTx(entries)
     .filter(t => t.amount > 0 && !t.exclude_from_stats)
     .forEach(t => {
       const c = t.category || '其他';
@@ -405,9 +466,9 @@ function renderPie(d) {
 }
 
 function renderTrend() {
-  const labels = DATA.map(d => d.year_month);
-  const totals = DATA.map(d =>
-    d.transactions.filter(t => t.amount > 0 && !t.exclude_from_stats).reduce((a, t) => a + t.amount, 0)
+  const labels = MONTHS;
+  const totals = MONTH_DATA.map(entries =>
+    allTx(entries).filter(t => t.amount > 0 && !t.exclude_from_stats).reduce((a, t) => a + t.amount, 0)
   );
 
   if (trendChart) trendChart.destroy();
@@ -432,10 +493,10 @@ function renderTrend() {
   });
 }
 
-function renderDaily(d) {
+function renderDaily(entries) {
   // Group charges by transaction day
   const byDay = {};
-  d.transactions
+  allTx(entries)
     .filter(t => t.amount > 0 && !t.exclude_from_stats)
     .forEach(t => {
       const day = t.tx_date.split('/')[2];  // "2026/01/21" → "21"
@@ -499,50 +560,64 @@ function makeTable(rows) {
   </div>`;
 }
 
-function renderTable(d) {
-  const allTx = [...d.transactions].sort((a, b) => a.tx_date.localeCompare(b.tx_date));
-
-  // Group by card
-  const cardGroups = {};
-  allTx.forEach(t => {
-    const key = t.card || '正卡';
-    if (!cardGroups[key]) cardGroups[key] = [];
-    cardGroups[key].push(t);
-  });
-
-  const cardOrder = ['正卡', ...Object.keys(cardGroups).filter(k => k !== '正卡').sort()];
-
+function renderTable(entries) {
   const CARD_NUMBERS = { '副卡1': '****4504', '副卡2': '****9746' };
 
-  const sections = cardOrder
-    .filter(card => cardGroups[card])
-    .map(card => {
-      const rows = cardGroups[card];
-      const total = rows.filter(t => t.amount > 0).reduce((s, t) => s + t.amount, 0);
-      const isSubCard = card !== '正卡';
-      const headerClass = isSubCard ? 'card-section-header sub-card-header' : 'card-section-header';
-      const cardNumNote = CARD_NUMBERS[card] ? ` <span style="font-size:0.78rem;font-weight:400;opacity:0.7">${CARD_NUMBERS[card]}</span>` : '';
-      return `<div class="card-section">
-        <div class="${headerClass}">
-          <h3>${isSubCard ? '💳 ' + card + cardNumNote : '💳 正卡'}
-          </h3>
-          <span class="section-total">消費小計 $${fmt(total)}</span>
-        </div>
-        ${makeTable(rows)}
-      </div>`;
-    });
+  const bankSections = entries.map(e => {
+    const bank = e.bank || 'hsbc';
+    const bankName = BANK_NAMES[bank] || bank;
+    const color = BANK_COLORS[bank] || '#1a1a2e';
+    const txs = [...e.transactions].sort((a, b) => a.tx_date.localeCompare(b.tx_date));
+    const bankTotal = txs.filter(t => t.amount > 0 && !t.exclude_from_stats).reduce((s, t) => s + t.amount, 0);
 
-  document.getElementById('txSections').innerHTML = sections.join('');
+    let inner;
+    if (bank === 'hsbc') {
+      // Group by card
+      const cardGroups = {};
+      txs.forEach(t => {
+        const key = t.card || '正卡';
+        if (!cardGroups[key]) cardGroups[key] = [];
+        cardGroups[key].push(t);
+      });
+      const cardOrder = ['正卡', ...Object.keys(cardGroups).filter(k => k !== '正卡').sort()];
+      inner = cardOrder.filter(card => cardGroups[card]).map(card => {
+        const rows = cardGroups[card];
+        const total = rows.filter(t => t.amount > 0).reduce((s, t) => s + t.amount, 0);
+        const isSubCard = card !== '正卡';
+        const headerClass = isSubCard ? 'card-section-header sub-card-header' : 'card-section-header';
+        const cardNumNote = CARD_NUMBERS[card] ? ` <span style="font-size:0.78rem;font-weight:400;opacity:0.7">${CARD_NUMBERS[card]}</span>` : '';
+        return `<div class="card-section">
+          <div class="${headerClass}">
+            <h3>${isSubCard ? '💳 ' + card + cardNumNote : '💳 正卡'}</h3>
+            <span class="section-total">消費小計 $${fmt(total)}</span>
+          </div>
+          ${makeTable(rows)}
+        </div>`;
+      }).join('');
+    } else {
+      inner = `<div class="card-section">${makeTable(txs)}</div>`;
+    }
+
+    return `<div class="bank-section">
+      <div class="bank-section-header" style="background:${color}">
+        <span class="bank-label">💳 ${bankName}</span>
+        <span class="bank-total">本期消費 $${fmt(bankTotal)}</span>
+      </div>
+      ${inner}
+    </div>`;
+  }).join('');
+
+  document.getElementById('txSections').innerHTML = bankSections;
 }
 
 function renderWater() {
-  // Collect water bills from ALL months
+  // Collect water bills from ALL months (all banks)
   const entries = [];
-  DATA.forEach(d => {
-    const bills = d.transactions.filter(t => t.category === '水電' && t.merchant && t.merchant.includes('水費'));
+  MONTH_DATA.forEach(monthEntries => {
+    const bills = allTx(monthEntries).filter(t => t.category === '水電' && t.merchant && t.merchant.includes('水費'));
     if (bills.length) {
       const total = bills.reduce((s, t) => s + t.amount, 0);
-      entries.push({ month: d.year_month, total, bills });
+      entries.push({ month: monthEntries[0].year_month, total, bills });
     }
   });
 
@@ -578,13 +653,13 @@ function renderWater() {
 function switchMonth(idx) {
   currentIdx = idx;
   renderTabs();
-  renderCards(DATA[currentIdx]);
-  renderAlerts(DATA[currentIdx]);
+  renderCards(MONTH_DATA[currentIdx]);
+  renderAlerts(MONTH_DATA[currentIdx]);
   renderWater();
   renderTrend();
-  renderPie(DATA[currentIdx]);
-  renderDaily(DATA[currentIdx]);
-  renderTable(DATA[currentIdx]);
+  renderPie(MONTH_DATA[currentIdx]);
+  renderDaily(MONTH_DATA[currentIdx]);
+  renderTable(MONTH_DATA[currentIdx]);
 }
 
 // Init

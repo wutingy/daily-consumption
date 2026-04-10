@@ -346,7 +346,8 @@
         "alert": false,
         "card": "副卡2"
       }
-    ]
+    ],
+    "bank": "hsbc"
   },
   {
     "year_month": "2025-12",
@@ -742,7 +743,8 @@
         "alert": false,
         "card": "副卡2"
       }
-    ]
+    ],
+    "bank": "hsbc"
   },
   {
     "year_month": "2026-01",
@@ -1221,8 +1223,108 @@
         "merchant": "SHOPEE PAY 退款",
         "category": "退款",
         "alert": false
+      },
+      {
+        "tx_date": "2026/01/04",
+        "posting_date": "2026/01/08",
+        "amount": 334,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/04",
+        "posting_date": "2026/01/08",
+        "amount": 679,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "樂購蝦皮 - 麥克健身運動",
+        "category": "網購",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/08",
+        "posting_date": "2026/01/09",
+        "amount": 2801,
+        "foreign_currency": "USD",
+        "foreign_amount": 89.0,
+        "merchant": "APE1097NEWMINDSTART",
+        "category": "訂閱服務",
+        "alert": true,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2026/01/21",
+        "posting_date": "2026/01/22",
+        "amount": 479,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "GOOGLE*YOUTUBEPREMIU",
+        "category": "訂閱服務",
+        "alert": false,
+        "card": "副卡1"
+      },
+      {
+        "tx_date": "2025/12/26",
+        "posting_date": "2025/12/31",
+        "amount": 1064,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油 - 卑南自助加油站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/12",
+        "posting_date": "2026/01/15",
+        "amount": 1872,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵公司 - 台東站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/12",
+        "posting_date": "2026/01/15",
+        "amount": 1904,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "臺鐵公司 - 台東站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/16",
+        "posting_date": "2026/01/21",
+        "amount": 1112,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油 - 卑南自助加油站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
+      },
+      {
+        "tx_date": "2026/01/20",
+        "posting_date": "2026/01/23",
+        "amount": 122,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "中油 - 卑南自助加油站",
+        "category": "交通",
+        "alert": false,
+        "card": "副卡2"
       }
-    ]
+    ],
+    "bank": "hsbc"
   },
   {
     "year_month": "2026-02",
@@ -1500,7 +1602,8 @@
         "alert": false,
         "card": "副卡2"
       }
-    ]
+    ],
+    "bank": "hsbc"
   },
   {
     "year_month": "2026-03",
@@ -1843,6 +1946,114 @@
         "category": "網購",
         "alert": false,
         "card": "副卡2"
+      }
+    ],
+    "bank": "hsbc"
+  },
+  {
+    "year_month": "2026-03",
+    "bank": "cathay",
+    "summary": {
+      "due_date": "2026/04/10",
+      "billing_date": "2026/03/23",
+      "previous_balance": 34970,
+      "current_balance": 7180,
+      "min_payment": 1009,
+      "credit_limit": 380000,
+      "interest_rate": "6.75%",
+      "year_month": "2026-03",
+      "filename": "信用卡電子帳單消費明細_11503.pdf"
+    },
+    "transactions": [
+      {
+        "tx_date": "2026/03/11",
+        "posting_date": "2026/03/11",
+        "amount": -34970,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "本行自動扣繳",
+        "category": "繳款/折抵",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/21",
+        "posting_date": "2026/02/25",
+        "amount": 2118,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "TAPPAY_Fabr",
+        "category": null,
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/23",
+        "posting_date": "2026/02/24",
+        "amount": 870,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "大全聯門市-PXPay",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/25",
+        "posting_date": "2026/02/26",
+        "amount": 216,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "大全聯門市-PXPay",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/25",
+        "posting_date": "2026/03/23",
+        "amount": 9,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "國外交易手續費-CLAUDE",
+        "category": "手續費",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/02/25",
+        "posting_date": "2026/02/26",
+        "amount": 627,
+        "foreign_currency": "USD",
+        "foreign_amount": 20.0,
+        "merchant": "CLAUDE.AI SUBSCRIPTION",
+        "category": "訂閱服務",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/02",
+        "posting_date": "2026/03/03",
+        "amount": 332,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "大全聯門市-PXPay",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/10",
+        "posting_date": "2026/03/11",
+        "amount": 2425,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "大全聯門市-PXPay",
+        "category": "超市/食材",
+        "alert": false
+      },
+      {
+        "tx_date": "2026/03/18",
+        "posting_date": "2026/03/19",
+        "amount": 583,
+        "foreign_currency": null,
+        "foreign_amount": null,
+        "merchant": "大全聯門市-PXPay",
+        "category": "超市/食材",
+        "alert": false
       }
     ]
   }

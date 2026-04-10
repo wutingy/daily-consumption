@@ -31,6 +31,25 @@ def main():
         statements = json.load(f)
     print(f'Loaded {len(statements)} months.')
 
+    # Checksum validation: 期初餘額 + 所有交易 = 期末餘額
+    errors = []
+    for entry in statements:
+        ym = entry.get('year_month', '?')
+        bank = entry.get('bank', '?')
+        summary = entry.get('summary', {})
+        expected = summary.get('current_balance')
+        previous = summary.get('previous_balance', 0)
+        if expected is None:
+            continue
+        actual = previous + sum(tx['amount'] for tx in entry.get('transactions', []))
+        if actual != expected:
+            errors.append(f'  [{bank}] {ym}: 期初{previous:,} + 交易合計 → {actual:,}，帳單應為 {expected:,}（差 {actual - expected:+,}）')
+    if errors:
+        print('\n⚠ Checksum 不符，請核對以下帳單：')
+        for e in errors:
+            print(e)
+        print()
+
     render_html(statements, output_path)
     print(f'\nDone! Open: {output_path}')
 

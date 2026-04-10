@@ -27,3 +27,6 @@ build/
 .idea/
 *.swp
 *.swo
+
+# Bank statement files (PDFs and extracted images — never commit)
+assets/
