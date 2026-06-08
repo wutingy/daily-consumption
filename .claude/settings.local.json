@@ -13,7 +13,16 @@
       "Bash(brew install:*)",
       "Bash(tesseract --list-langs)",
       "Bash(/opt/homebrew/bin/tesseract --version)",
-      "Bash(/opt/homebrew/bin/tesseract --list-langs)"
+      "Bash(/opt/homebrew/bin/tesseract --list-langs)",
+      "Bash(python -c \"import json; d=json.load\\(open\\('data/transactions.json'\\)\\); print\\('months:', [ \\(e.get\\('bank'\\),e.get\\('year_month'\\)\\) for e in d]\\); print\\('--- last entry sample ---'\\); import sys; print\\(json.dumps\\(d[-1], ensure_ascii=False, indent=2\\)[:2000]\\)\")",
+      "Bash(zsh -lic 'which python')",
+      "Bash(python3 -c \"import pdfplumber; print\\('pdfplumber ok'\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(pdftotext -layout assets/hsbc-pdf/eStatement_202605.pdf -)",
+      "Bash(pdftotext -layout -upw F227597537 assets/hsbc-pdf/eStatement_202605.pdf -)",
+      "Bash(pdftotext -upw F227597537 assets/hsbc-pdf/eStatement_202605.pdf -)",
+      "Bash(pdftotext -layout -f 2 -l 2 -upw F227597537 assets/hsbc-pdf/eStatement_202605.pdf -)",
+      "Bash(pdftotext -layout -f 3 -l 3 -upw F227597537 assets/hsbc-pdf/eStatement_202605.pdf -)"
     ]
   }
 }

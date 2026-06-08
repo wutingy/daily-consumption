@@ -10,32 +10,29 @@ HSBC 現金回饋御璽卡月結單分析工具。
 
 ```
 assets/
-  hsbc/    ← HSBC 帳單放這裡
-  cathay/  ← 國泰世華帳單放這裡
+  hsbc-pdf/  ← HSBC 帳單 PDF 放這裡
+  cathay/    ← 國泰世華帳單放這裡
 ```
 
 其餘步驟：
 
-1. **PDF 轉圖片**
+1. **請 Claude 轉成資料**
+
+   直接跟 Claude Code 說「把 `eStatement_YYYYMM.pdf` 轉成資料」即可。Claude 會：
+   - 從 **PDF 文字層**抽取日期與金額（精確，非 OCR 猜測）
+   - 把 PDF 渲染成圖片後讀取**商家名稱**（中文是 CID 字型，無法抽文字）
+   - **逐筆列出讓你確認**，確認後才寫入 `data/transactions.json`
+
+   詳細抽取與驗證方法見 `CLAUDE.md`。（PDF 有密碼保護，密碼沿用本機 settings。）
+
+   > 需要時也可手動把 PDF 轉圖片：`python3 src/pdf_to_images.py <pdf> --password <密碼> --pages <N>`
+
+2. **產出報表**
+
+   寫入 JSON 後 hook 會自動重新產生報表；也可手動執行：
 
    ```bash
-   python src/pdf_to_images.py
-   ```
-
-   自動掃描 `assets/**/*.pdf` 並轉成 PNG，存入同目錄下與 PDF 同名的資料夾。
-
-2. **Claude 解析圖片，更新 JSON**
-
-   把 `assets/eStatement_YYYYMM/` 裡的截圖貼給 Claude Code，Claude 會直接新增或更新 `data/transactions.json`。
-
-   需提供的截圖：
-   - **第 1 頁**：消費摘要（本期應繳總額、本期回饋金、繳款截止日）
-   - **第 2 頁**：交易明細（商家名稱、金額、副卡分界）
-
-3. **產出報表**
-
-   ```bash
-   python run.py && open output/index.html
+   python3 run.py && open output/index.html
    ```
 
 ---
@@ -53,7 +50,7 @@ assets/
 
 | 副卡 | 末四碼 |
 |------|--------|
-| 副卡1 | ****4504 |
+| 副卡1 | ****7593 |
 | 副卡2 | ****9746 |
 
 ---

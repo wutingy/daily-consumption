@@ -22,7 +22,9 @@
       "Bash(/usr/bin/python3 src/pdf_to_images.py assets/hsbc/eStatement_202512.pdf assets/hsbc/eStatement_202601.pdf assets/hsbc/eStatement_202603.pdf --pages 2 --password F227597537)",
       "Bash(/usr/bin/python3 src/pdf_to_images.py assets/hsbc/eStatement_202601.pdf --password F227597537 --pages 10)",
       "Bash(git remote:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git push:*)"
     ]
   },
   "hooks": {

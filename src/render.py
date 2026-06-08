@@ -561,7 +561,7 @@ function makeTable(rows) {
 }
 
 function renderTable(entries) {
-  const CARD_NUMBERS = { '副卡1': '****4504', '副卡2': '****9746' };
+  const CARD_NUMBERS = { '副卡1': '****7593', '副卡2': '****9746' };
 
   const bankSections = entries.map(e => {
     const bank = e.bank || 'hsbc';
